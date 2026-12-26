@@ -1,0 +1,30 @@
+[
+  {
+    "name": "supported_refund_window",
+    "answer": "Customers can request a full refund within 30 days of purchase. Items must be unused and returned in original packaging.",
+    "required_facts": ["30 days", "original packaging"],
+    "expected_overall": "supported",
+    "expected_missing_count": 0
+  },
+  {
+    "name": "unsupported_free_shipping",
+    "answer": "We offer free overnight drone delivery worldwide with every order. Every customer receives a lifetime warranty extension.",
+    "required_facts": [],
+    "expected_overall": "unsupported",
+    "expected_missing_count": 0
+  },
+  {
+    "name": "partial_mixed_claims",
+    "answer": "Customers can request a full refund within 30 days of purchase. You also receive a bonus store coupon on every return.",
+    "required_facts": ["unused", "original packaging"],
+    "expected_overall": "partial",
+    "expected_missing_count": 2
+  },
+  {
+    "name": "contradicts_window_and_gift_cards",
+    "answer": "Customers can request a full refund within 90 days of purchase. Gift cards are eligible for refunds.",
+    "required_facts": [],
+    "expected_overall": "contradicts",
+    "expected_missing_count": 0
+  }
+]
